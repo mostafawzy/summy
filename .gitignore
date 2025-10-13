@@ -1,0 +1,35 @@
+# --- Global ignores ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.lock
+.env
+.venv/
+dist/
+build/
+*.zip
+
+# --- FastAPI specific ---
+FastAPI/__pycache__/
+FastAPI/.venv/
+FastAPI/poetry.lock
+
+# --- React specific ---
+ReactJS/node_modules/
+ReactJS/dist/
+ReactJS/dist-ssr/
+ReactJS/build/
+ReactJS/*.local
+
+# --- OS/Editor junk ---
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
